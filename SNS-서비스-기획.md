@@ -16,6 +16,7 @@
 - DB 레플리카 (master, slave)
 - 여기저기 비동기 처리
 - Flyway 적용
+- Jasypt로 프로퍼티 암호화
 
 ## 컨벤션
 
