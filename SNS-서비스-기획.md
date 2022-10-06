@@ -17,6 +17,7 @@
 - 여기저기 비동기 처리
 - Flyway 적용
 - Jasypt로 프로퍼티 암호화
+- soft delete 구현할 때 `@Where`과 `@SQLDelete`를 사용하면 깔끔하게 구현 가능합니다. ([링크](https://hello-backend.tistory.com/m/151))
 
 ## 컨벤션
 
