@@ -33,3 +33,17 @@ close #1234
 ## Github commit issue 
 
 - [Github commit doc](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
+
+-----
+
+# Issue naming
+
+- [TYPE] 이슈에 대한 한 줄 설명
+- ex. `[FEAT] 유저, 채팅 내역 관련 테이블 설계 및 JPA 엔티티 구현`
+
+-----
+
+# Branch naming
+
+- feature/#{issue_number}-부가설명
+- ex. `feature/#1-implement_sign_up`
